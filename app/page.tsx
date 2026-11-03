@@ -156,17 +156,32 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="contact" className="mx-auto max-w-6xl px-6 py-24">
+
+      <section
+        id="contact"
+        className="mx-auto max-w-6xl px-6 py-24"
+      >
         <p className="mb-3 text-sm uppercase tracking-[0.3em] text-neutral-500">
           Contact
         </p>
 
-        <h2 className="text-4xl font-bold">Get in touch.</h2>
+        <h2 className="text-4xl font-bold">
+          Get in touch
+        </h2>
 
-        <p className="mt-6 text-neutral-400">
-          Contact details and professional links will be added here.
+        <p className="mt-6 max-w-2xl text-neutral-400">
+          Interested in working together or have a question?
+          Feel free to get in touch via email.
         </p>
+
+        <a
+          href="mailto:christopher.merrin@hotmail.com"
+          className="mt-8 inline-flex items-center rounded-lg border border-neutral-700 px-6 py-3 font-medium text-neutral-100 transition hover:border-neutral-500 hover:bg-neutral-900"
+        >
+          Email Me →
+        </a>
       </section>
+
 
       <footer className="border-t border-neutral-900 px-6 py-10 text-center text-sm text-neutral-600">
         christophermerrin.dev
