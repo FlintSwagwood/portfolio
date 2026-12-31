@@ -88,11 +88,28 @@ export default function Home() {
 
           <article className="rounded-2xl border border-neutral-800 bg-neutral-900 p-8">
             <p className="text-sm text-neutral-500">Project 02</p>
-            <h3 className="mt-3 text-2xl font-semibold">Coming soon</h3>
+
+            <h3 className="mt-3 text-2xl font-semibold">
+              Image Converter
+            </h3>
+
             <p className="mt-4 text-neutral-400">
-              Additional applications will demonstrate frontend, backend and
-              deployment work.
+              A browser-based image conversion and optimisation
+              tool supporting JPEG, PNG and WebP, with real-time
+              previews, compression controls and image resizing.
+              All processing takes place locally on your device.
             </p>
+
+            <p className="mt-4 text-sm text-neutral-500">
+              Next.js · React · TypeScript · Canvas API
+            </p>
+
+            <a
+              href="/projects/image-converter"
+              className="mt-6 inline-flex rounded-lg border border-neutral-700 px-5 py-3 font-medium text-neutral-100 transition hover:border-neutral-500 hover:bg-neutral-800"
+            >
+              Open Image Converter →
+            </a>
           </article>
         </div>
       </section>
